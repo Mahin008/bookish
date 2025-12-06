@@ -65,12 +65,3 @@ This project is open-source and available under the MIT License.
 
 Mahin Hossain
 GitHub: Mahin008
-
-If you'd like, I can also:
-
-✅ Add badges (build, version, stars, issues, etc.)
-✅ Make the README more stylish with emojis
-✅ Add a project logo banner
-✅ Include a "Future Improvements" section
-
-Just tell me!
