@@ -50,10 +50,10 @@ flutter run
 (Add your app screenshots here)
 
 ![App Screenshot 1](WhatsApp Image 2025-12-06 at 9.47.34 PM.jpeg)
-![App Screenshot 2](WhatsApp Image 2025-12-06 at 9.47.36 PM (1))
-![App Screenshot 2](WhatsApp Image 2025-12-06 at 9.47.35 PM (1))
-![App Screenshot 2](WhatsApp Image 2025-12-06 at 9.47.36 PM)
-![App Screenshot 2](WhatsApp Image 2025-12-06 at 9.47.35 PM)
+![App Screenshot 2](WhatsApp Image 2025-12-06 at 9.47.36 PM (1).jpeg)
+![App Screenshot 2](WhatsApp Image 2025-12-06 at 9.47.35 PM (1).jpeg)
+![App Screenshot 2](WhatsApp Image 2025-12-06 at 9.47.36 PM.jpeg)
+![App Screenshot 2](WhatsApp Image 2025-12-06 at 9.47.35 PM.jpeg)
 
 
 🤝 Contributing
