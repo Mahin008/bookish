@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "139350572959",
+    "project_id": "bookish-e25f8",
+    "storage_bucket": "bookish-e25f8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:139350572959:android:c50d46e404519fe27307aa",
+        "android_client_info": {
+          "package_name": "com.example.bookish"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0SWRfiIJOeetbFcIJNBpM_iA3hP7EDdA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
